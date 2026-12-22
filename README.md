@@ -6,7 +6,7 @@ AI researcher · financial NLP · multimodal affect &amp; deception analysis · 
 
 I treat central-bank and corporate communication as a multimodal signal: what speakers say, how they hedge or evade under questioning, and what their face and delivery reveal that the transcript does not. I build interpretable models and benchmarks for evasion and discourse analysis in financial Q&amp;A — FOMC press conferences, earnings calls — and I work on multimodal video+text understanding and LLM-as-judge evaluation. The through-line: turn affect, pragmatics, and deception cues into measurable, falsifiable signals.
 
-**Now (2026):** finishing a PhD on agent-based financial question generation; building autonomous, validation-gated research-and-trading systems; incoming Visiting Researcher at Tsinghua SIGS (Sep 2026).
+**Now (2026):** finishing a PhD on agent-based financial question generation; building autonomous, validation-gated research-and-trading systems; Visiting Researcher at Tsinghua SIGS (since Sep 2026).
 
 ## Research
 
@@ -14,28 +14,28 @@ Financial NLP and central-bank communication:
 
 | Paper | Venue / Year | What it shows |
 |---|---|---|
-| Multi-modal Understanding of FOMC Press Conferences for Question Generation via Visual and Textual Cues | IEEE Access, 2025 | FOMC-QA, a ~40h multimodal video+transcript dataset; Vision-Language Models beat text-only LLMs at financial question generation by exploiting visual grounding. |
-| Detecting Evasive Answers in Financial Q&amp;A: A Psychological Discourse Taxonomy and Lightweight Baselines | FinNLP Workshop @ EMNLP 2025 | A deception-psychology taxonomy and interpretable baselines (hedges, tense, embedding alignment) for evasive-answer detection on annotated earnings-call Q&amp;A. |
-| Evasive Answers in Financial Q&amp;A: Earnings Calls vs. FOMC Press Conferences | NeurIPS 2025 Workshop on Generative AI in Finance | A three-level psychology/pragmatics taxonomy and lightweight baselines, comparing evasion in earnings calls vs. FOMC press conferences. |
+| [Multi-modal Understanding of FOMC Press Conferences for Question Generation via Visual and Textual Cues](https://doi.org/10.1109/ACCESS.2025.3625120) | IEEE Access, 2025 | FOMC-QA, a ~40h multimodal video+transcript dataset; Vision-Language Models beat text-only LLMs at financial question generation by exploiting visual grounding. |
+| [Detecting Evasive Answers in Financial Q&amp;A: A Psychological Discourse Taxonomy and Lightweight Baselines](https://doi.org/10.18653/v1/2025.finnlp-2.12) | FinNLP Workshop @ EMNLP 2025 | A deception-psychology taxonomy and interpretable baselines (hedges, tense, embedding alignment) for evasive-answer detection on annotated earnings-call Q&amp;A. |
+| [Evasive Answers in Financial Q&amp;A: Earnings Calls vs. FOMC Press Conferences](https://neurips.cc/virtual/2025/132563) | NeurIPS 2025 Workshop on Generative AI in Finance | A three-level psychology/pragmatics taxonomy and lightweight baselines, comparing evasion in earnings calls vs. FOMC press conferences. |
 | Enriching Datasets with Demographics through Large Language Models: What's in a Name? | Preprint, 2024 ([arXiv:2409.11491](https://arxiv.org/abs/2409.11491)) | Zero-shot LLMs match or beat bespoke supervised models at name-based demographic enrichment; surfaces systematic LLM biases (notably age underestimation). |
-| Mapping Hong Kong's Financial Ecosystem: A Network Analysis of the SFC's Licensed Professionals and Institutions | Complex Networks 2024 | Network analysis of Hong Kong's licensed financial professionals and institutions. |
+| [Mapping Hong Kong's Financial Ecosystem: A Network Analysis of the SFC's Licensed Professionals and Institutions](https://doi.org/10.1007/978-3-031-82431-9_21) | Complex Networks 2024 | Network analysis of Hong Kong's licensed financial professionals and institutions. |
 
 Computer vision — detection, tracking, and face analysis:
 
 | Paper | Venue / Year | What it shows |
 |---|---|---|
-| EfficientFaceV2S: A Lightweight Model and a Benchmarking Approach for Drone-Captured Face Recognition | Expert Systems with Applications, 2025 | A lightweight model and benchmark for face recognition on drone-captured imagery. |
-| ELTrack: Events-Language Description for Visual Object Tracking | IEEE Access, 2025 | Language-described, event-based visual object tracking. |
-| Multi-scale Hierarchical Contour Framework for Detecting Cluttered Threats in Baggage Security | IEEE Access, 2024 | A multi-scale contour framework for detecting cluttered threats in X-ray baggage. |
-| Autonomous Drone-Person Tracking and Following in Uniform Appearance Scenarios | ECCV 2024 Workshops | Drone-based person tracking and following under uniform-appearance conditions. |
-| Integrating Vision-Language Supervision for Uniform Appearance Tracking | IEEE ICIP 2024 | Vision-language supervision for tracking targets of near-identical appearance. |
-| Detection Transformer Framework for Recognition of Heavily Occluded Suspicious Objects | IEEE CIVEMSA 2023 | A DETR-based framework for recognizing heavily occluded suspicious objects. |
+| [EfficientFaceV2S: A Lightweight Model and a Benchmarking Approach for Drone-Captured Face Recognition](https://doi.org/10.1016/j.eswa.2025.126786) | Expert Systems with Applications, 2025 | A lightweight model and benchmark for face recognition on drone-captured imagery. |
+| [ELTrack: Events-Language Description for Visual Object Tracking](https://doi.org/10.1109/ACCESS.2025.3540445) | IEEE Access, 2025 | Language-described, event-based visual object tracking. |
+| [Multi-scale Hierarchical Contour Framework for Detecting Cluttered Threats in Baggage Security](https://doi.org/10.1109/ACCESS.2024.3407720) | IEEE Access, 2024 | A multi-scale contour framework for detecting cluttered threats in X-ray baggage. |
+| [Autonomous Drone-Person Tracking and Following in Uniform Appearance Scenarios](https://doi.org/10.1007/978-3-031-91767-7_3) | ECCV 2024 Workshops | Drone-based person tracking and following under uniform-appearance conditions. |
+| [Integrating Vision-Language Supervision for Uniform Appearance Tracking](https://doi.org/10.1109/ICIP51287.2024.10648244) | IEEE ICIP 2024 | Vision-language supervision for tracking targets of near-identical appearance. |
+| [Detection Transformer Framework for Recognition of Heavily Occluded Suspicious Objects](https://doi.org/10.1109/CIVEMSA57781.2023.10231015) | IEEE CIVEMSA 2023 | A DETR-based framework for recognizing heavily occluded suspicious objects. |
 
 Earlier work:
 
 | Paper | Venue / Year | What it shows |
 |---|---|---|
-| Deep Learning-Based Health Monitoring for Photovoltaic Systems | IEEE Journal of Photovoltaics, 2025 | A two-stage UAV-imagery pipeline (SegFormer segmentation + YOLOv8 anomaly detection) for PV health monitoring. My MSc thesis work. [code](https://github.com/khshalnuaimi/pv-health-monitoring) |
+| [Deep Learning-Based Health Monitoring for Photovoltaic Systems](https://doi.org/10.1109/JPHOTOV.2025.3563887) | IEEE Journal of Photovoltaics, 2025 | A two-stage UAV-imagery pipeline (SegFormer segmentation + YOLOv8 anomaly detection) for PV health monitoring. My MSc thesis work. [code](https://github.com/khshalnuaimi/pv-health-monitoring) |
 
 Several manuscripts on FOMC/ECB communication, facial-behavior benchmarks, and discourse modeling are under review.
 
