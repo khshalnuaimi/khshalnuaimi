@@ -14,6 +14,7 @@ Financial NLP and central-bank communication:
 
 | Paper | Venue / Year | What it shows |
 |---|---|---|
+| [Replay Is Not Robustness: Composition Stress Tests for LLM-Judge Evaluation](https://neurips.cc/virtual/2026/175737) | NeurIPS 2026 Workshop on Self-Evolving Diversity-Driven Search for Robust AI Systems (EvoRobust) | In recorded examples from stress tests of LLM-judge evaluation, changing which items or judges are included changes agreement scores and can reverse the order of judges, even when the original item selection can be replayed exactly. |
 | [Multi-modal Understanding of FOMC Press Conferences for Question Generation via Visual and Textual Cues](https://doi.org/10.1109/ACCESS.2025.3625120) | IEEE Access, 2025 | FOMC-QA, a ~40h multimodal video+transcript dataset; Vision-Language Models beat text-only LLMs at financial question generation by exploiting visual grounding. |
 | [Detecting Evasive Answers in Financial Q&amp;A: A Psychological Discourse Taxonomy and Lightweight Baselines](https://doi.org/10.18653/v1/2025.finnlp-2.12) | FinNLP Workshop @ EMNLP 2025 | A deception-psychology taxonomy and interpretable baselines (hedges, tense, embedding alignment) for evasive-answer detection on annotated earnings-call Q&amp;A. |
 | [Evasive Answers in Financial Q&amp;A: Earnings Calls vs. FOMC Press Conferences](https://neurips.cc/virtual/2025/132563) | NeurIPS 2025 Workshop on Generative AI in Finance | A three-level psychology/pragmatics taxonomy and lightweight baselines, comparing evasion in earnings calls vs. FOMC press conferences. |
